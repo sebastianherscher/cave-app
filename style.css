@@ -1,0 +1,8 @@
+:root{color-scheme:dark}
+body{margin:0;background:#140a06;color:#f1e4d8;font:18px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:38rem;margin:0 auto;padding:4rem 1.5rem}
+img{width:120px;height:120px;border-radius:27px;display:block}
+h1{font-size:2.2rem;line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.15rem;margin:2.2rem 0 .4rem;color:#ff9a5c}
+p{margin:.5rem 0}a{color:#ffb483}
+footer{margin-top:3.5rem;font-size:.9rem;color:#bda595}
